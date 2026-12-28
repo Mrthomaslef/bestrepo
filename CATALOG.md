@@ -1,17 +1,17 @@
 # Catalogue BestRepo — dépôts recommandés pour les projets de Thomas
 
-_Généré le 2026-12-26 par scripts/build_data.py — ne pas éditer à la main (modifier scripts/curated.py)._
+_Généré le 2026-12-28 par scripts/build_data.py — ne pas éditer à la main (modifier scripts/curated.py)._
 
 Format : `owner/repo` (★ étoiles · niveau · type) — à quoi ça sert · **Pour Thomas :** usage · `démarrage`
 
 ## 🧠 IA locale & modèles (`ia-locale`)
 _Faire tourner des modèles d'IA directement sur ton Mac, sans envoyer de données (idéal pour tout ce qui touche au médical)._
 
-- `ollama/ollama` ⭐ (★191k · facile · app) — Télécharge et fait tourner des LLM (Llama, Qwen, Mistral, Gemma…) en local en une commande. **Pour Thomas :** Anonymiser ou reformuler un CR, résumer un article, sans que rien ne quitte ton Mac. Tes scripts Python peuvent l'appeler comme une API. · `brew install ollama && ollama run qwen3`
+- `ollama/ollama` ⭐ (★192k · facile · app) — Télécharge et fait tourner des LLM (Llama, Qwen, Mistral, Gemma…) en local en une commande. **Pour Thomas :** Anonymiser ou reformuler un CR, résumer un article, sans que rien ne quitte ton Mac. Tes scripts Python peuvent l'appeler comme une API. · `brew install ollama && ollama run qwen3`
 - `huggingface/transformers` (★170k · avancé · lib) — La bibliothèque de référence pour utiliser des milliers de modèles pré-entraînés. **Pour Thomas :** Base de tout projet de recherche IA (texte ou image) en Python. · `pip install transformers`
 - `langgenius/dify` (★164k · moyen · selfhost) — Plateforme visuelle pour créer des assistants et workflows IA. **Pour Thomas :** Monter un assistant « protocoles du service » sans coder. · `docker compose up -d (voir README)`
 - `open-webui/open-webui` ⭐ (★162k · moyen · selfhost) — Une interface type ChatGPT pour tes modèles locaux (Ollama) ou distants, avec documents et recherche. **Pour Thomas :** Ton « ChatGPT privé » : glisser un PDF de recommandations SFR/ESSR et poser des questions dessus en local. · `docker run -d -p 3000:8080 ghcr.io/open-webui/open-webui:main`
-- `Comfy-Org/ComfyUI` (★153k · moyen · app) — Génération d'images (Stable Diffusion, Flux…) par nœuds visuels. **Pour Thomas :** Créer les logos illustrés de tes apps du Tapp Store et des visuels de cours. · `Télécharger ComfyUI Desktop (macOS)`
+- `Comfy-Org/ComfyUI` (★154k · moyen · app) — Génération d'images (Stable Diffusion, Flux…) par nœuds visuels. **Pour Thomas :** Créer les logos illustrés de tes apps du Tapp Store et des visuels de cours. · `Télécharger ComfyUI Desktop (macOS)`
 - `ggml-org/llama.cpp` (★141k · avancé · cli) — Le moteur d'inférence LLM en C/C++ optimisé Apple Silicon, à la base de la plupart des outils locaux. **Pour Thomas :** Pour aller plus loin qu'Ollama : quantification, serveur compatible OpenAI ultra léger. · `brew install llama.cpp`
 - `Mintplex-Labs/anything-llm` (★70k · facile · app) — App de bureau tout-en-un : discuter avec tes documents (RAG) avec n'importe quel modèle. **Pour Thomas :** Indexer ta biblio Zotero / tes cours et interroger l'ensemble en langage naturel. · `Télécharger l'app macOS sur anythingllm.com`
 - `janhq/jan` (★47k · facile · app) — Alternative open-source à ChatGPT qui tourne 100 % hors-ligne. **Pour Thomas :** L'option la plus simple si tu veux une IA locale sans terminal. · `brew install --cask jan`
@@ -20,14 +20,14 @@ _Faire tourner des modèles d'IA directement sur ton Mac, sans envoyer de donné
 ## 🤖 Agents de code & Claude (`agents`)
 _Les outils qui te font gagner le plus de temps pour créer et maintenir tes web-apps (Tapp Store, Cochin RI, quiz…)._
 
-- `obra/superpowers` (★344k · moyen · extension) — Bibliothèque de skills qui imposent une méthode (spec → plan → tests → vérification) aux agents. **Pour Thomas :** Tu l'utilises déjà en partie (skill superpowers) : la source pour les mises à jour. · `/plugin install dans Claude Code`
+- `obra/superpowers` (★345k · moyen · extension) — Bibliothèque de skills qui imposent une méthode (spec → plan → tests → vérification) aux agents. **Pour Thomas :** Tu l'utilises déjà en partie (skill superpowers) : la source pour les mises à jour. · `/plugin install dans Claude Code`
 - `n8n-io/n8n` ⭐ (★216k · moyen · selfhost) — Automatisations visuelles type Zapier, avec nœuds IA, auto-hébergeable. **Pour Thomas :** « Nouveau mail du secrétariat → ligne dans l'Agenda RI → SMS de rappel » sans écrire de code. · `npx n8n`
-- `anthropics/claude-code` ⭐ (★160k · moyen · cli) — L'agent de code de Claude dans le terminal : lit, modifie, teste et pousse ton code. **Pour Thomas :** C'est déjà ton moteur via T3 Code. Le dépôt sert pour suivre les nouveautés, plugins et signaler des bugs. · `npm i -g @anthropic-ai/claude-code`
+- `anthropics/claude-code` ⭐ (★161k · moyen · cli) — L'agent de code de Claude dans le terminal : lit, modifie, teste et pousse ton code. **Pour Thomas :** C'est déjà ton moteur via T3 Code. Le dépôt sert pour suivre les nouveautés, plugins et signaler des bugs. · `npm i -g @anthropic-ai/claude-code`
 - `x1xhlol/system-prompts-and-models-of-ai-tools` (★145k · facile · liste) — Collection des prompts système des grands outils IA (Cursor, v0, Claude…). **Pour Thomas :** S'inspirer pour écrire de meilleurs prompts pour tes propres assistants. · `Lire sur GitHub`
 - `openai/codex` (★140k · moyen · cli) — L'agent de code d'OpenAI dans le terminal. **Pour Thomas :** Idem : utile en relais ou pour comparer les approches (skill council). · `npm i -g @openai/codex`
-- `browser-use/browser-use` (★124k · avancé · lib) — Permet à une IA de piloter un vrai navigateur (cliquer, remplir, lire). **Pour Thomas :** Automatiser une tâche web répétitive (récupérer un planning, remplir un formulaire administratif). · `pip install browser-use`
+- `browser-use/browser-use` (★125k · avancé · lib) — Permet à une IA de piloter un vrai navigateur (cliquer, remplir, lire). **Pour Thomas :** Automatiser une tâche web répétitive (récupérer un planning, remplir un formulaire administratif). · `pip install browser-use`
 - `google-gemini/gemini-cli` (★110k · moyen · cli) — L'agent en ligne de commande de Google Gemini. **Pour Thomas :** Un deuxième avis ou une alternative quand ton quota Claude est atteint. · `npm i -g @google/gemini-cli`
-- `microsoft/playwright` (★103k · avancé · lib) — Automatisation et tests de navigateurs (Chrome, Safari, Firefox). **Pour Thomas :** Tester automatiquement tes web-apps sur un format iPhone avant chaque push. · `npm init playwright@latest`
+- `microsoft/playwright` (★104k · avancé · lib) — Automatisation et tests de navigateurs (Chrome, Safari, Firefox). **Pour Thomas :** Tester automatiquement tes web-apps sur un format iPhone avant chaque push. · `npm init playwright@latest`
 - `modelcontextprotocol/servers` ⭐ (★93k · moyen · lib) — Les serveurs MCP officiels : brancher Claude sur des fichiers, Git, le web, des bases de données… **Pour Thomas :** Donner à tes agents l'accès à Google Drive, au navigateur ou à une base SQLite de tes projets. · `Voir README de chaque serveur (npx …)`
 - `hesreallyhim/awesome-claude-code` (★61k · facile · liste) — La liste communautaire des meilleures commandes, hooks, skills et workflows Claude Code. **Pour Thomas :** Piocher des skills/hooks prêts à l'emploi pour ton écosystème T3. · `Lire sur GitHub`
 - `anthropics/claude-cookbooks` (★57k · moyen · liste) — Recettes officielles Anthropic : RAG, outils, vision, extraction structurée… **Pour Thomas :** Copier une recette pour extraire automatiquement des données d'un CR ou d'une capture. · `Lire les notebooks dans le navigateur`
@@ -45,15 +45,15 @@ _Viewers, segmentation automatique et bibliothèques DICOM — directement utile
 - `InsightSoftwareConsortium/ITK` (★2k · avancé · lib) — Boîte à outils historique de traitement d'images médicales (filtres, recalage). **Pour Thomas :** Recaler deux examens (avant / après RF) pour comparer précisément. · `pip install itk`
 - `nroduit/Weasis` (★1k · facile · app) — Viewer DICOM de bureau gratuit, rapide, multiplateforme. **Pour Thomas :** Ouvrir un CD patient ou un export sur ton Mac perso sans OsiriX payant. · `Télécharger sur weasis.org`
 - `cornerstonejs/cornerstone3D` (★1k · avancé · lib) — La bibliothèque JavaScript qui fait le rendu DICOM 2D/3D (utilisée par OHIF). **Pour Thomas :** Intégrer un vrai viewer (fenêtrage, scroll, MPR) dans tes quiz Cochin MSK. · `npm i @cornerstonejs/core`
-- `horosproject/horos` (★659 · facile · app) — Viewer DICOM gratuit pour macOS (dérivé d'OsiriX). **Pour Thomas :** Alternative familière à OsiriX pour revoir des cas d'enseignement. · `Télécharger sur horosproject.org`
+- `horosproject/horos` (★661 · facile · app) — Viewer DICOM gratuit pour macOS (dérivé d'OsiriX). **Pour Thomas :** Alternative familière à OsiriX pour revoir des cas d'enseignement. · `Télécharger sur horosproject.org`
 - `jodogne/OrthancMirror` (★44 · moyen · selfhost) — Mini-PACS léger avec API REST. **Pour Thomas :** Un PACS d'enseignement perso pour stocker tes cas anonymisés et les servir à OHIF. · `brew install --cask orthanc (ou Docker)`
 
 ## 📚 Recherche, biblio & Second Brain (`savoir`)
 _Gérer articles, PDF et notes : BiblioOstéo, Zotero, Obsidian, extraction de texte des PDF._
 
-- `microsoft/markitdown` (★204k · moyen · cli) — Convertit presque tout (PDF, Office, images, audio) en Markdown pour les LLM. **Pour Thomas :** Préparer des documents pour les donner à Claude en contexte. · `pip install 'markitdown[all]'`
+- `microsoft/markitdown` (★205k · moyen · cli) — Convertit presque tout (PDF, Office, images, audio) en Markdown pour les LLM. **Pour Thomas :** Préparer des documents pour les donner à Claude en contexte. · `pip install 'markitdown[all]'`
 - `Stirling-Tools/Stirling-PDF` (★100k · moyen · selfhost) — Toutes les opérations PDF (fusion, découpe, OCR, signature, compression) en local. **Pour Thomas :** Remplace iLovePDF sans envoyer de documents sensibles sur Internet. · `docker run -p 8080:8080 stirlingtools/stirling-pdf`
-- `docling-project/docling` ⭐ (★72k · moyen · lib) — Convertit PDF/Word/PPT en Markdown propre (tableaux, figures, formules). **Pour Thomas :** Transformer des articles ou anciens cours PowerPoint en notes Obsidian exploitables. · `pip install docling`
+- `docling-project/docling` ⭐ (★73k · moyen · lib) — Convertit PDF/Word/PPT en Markdown propre (tableaux, figures, formules). **Pour Thomas :** Transformer des articles ou anciens cours PowerPoint en notes Obsidian exploitables. · `pip install docling`
 - `paperless-ngx/paperless-ngx` (★50k · moyen · selfhost) — Gestion documentaire : scan, OCR, tags automatiques, recherche. **Pour Thomas :** Une version auto-hébergée de ton coffre-fort de documents (impôts, contrats, fiches de paie). · `Docker (script d'installation dans le README)`
 - `logseq/logseq` (★46k · facile · app) — Prise de notes en blocs reliés, open-source, local. **Pour Thomas :** Alternative à Obsidian pour un journal quotidien de vacation. · `brew install --cask logseq`
 - `datalab-to/marker` (★41k · moyen · cli) — PDF → Markdown très fidèle, rapide, avec OCR. **Pour Thomas :** Numériser des livres ou polycopiés scannés de radiologie. · `pip install marker-pdf`
@@ -68,9 +68,9 @@ _Les briques pour des apps mobiles rapides, belles et hors-ligne sur GitHub Page
 
 - `shadcn-ui/ui` (★132k · avancé · lib) — Composants d'interface élégants à copier dans ton projet. **Pour Thomas :** Des écrans pro (tableaux, formulaires, dialogues) pour tes apps React. · `npx shadcn@latest init`
 - `mrdoob/three.js` (★123k · avancé · lib) — 3D dans le navigateur (WebGL/WebGPU). **Pour Thomas :** Monopoly 3D, ou un modèle 3D d'articulation manipulable pour l'enseignement. · `npm i three`
-- `supabase/supabase` (★116k · avancé · selfhost) — Alternative open-source à Firebase (Postgres, auth, stockage). **Pour Thomas :** Synchroniser des données entre iPhone et Mac (AssMat, Agenda Famille) ou rendre une app multi-utilisateurs (internes de Radio B). · `Version cloud gratuite ou Docker`
+- `supabase/supabase` (★117k · avancé · selfhost) — Alternative open-source à Firebase (Postgres, auth, stockage). **Pour Thomas :** Synchroniser des données entre iPhone et Mac (AssMat, Agenda Famille) ou rendre une app multi-utilisateurs (internes de Radio B). · `Version cloud gratuite ou Docker`
 - `tailwindlabs/tailwindcss` ⭐ (★99k · moyen · lib) — CSS utilitaire : des interfaces propres et responsives très vite. **Pour Thomas :** Uniformiser le style de toutes tes apps du Tapp Store. · `npm i tailwindcss`
-- `sveltejs/svelte` (★90k · avancé · lib) — Framework web compilé, léger et agréable à écrire. **Pour Thomas :** Pour une app plus ambitieuse (Agenda RI) avec beaucoup d'états. · `npx sv create mon-app`
+- `sveltejs/svelte` (★91k · avancé · lib) — Framework web compilé, léger et agréable à écrire. **Pour Thomas :** Pour une app plus ambitieuse (Agenda RI) avec beaucoup d'états. · `npx sv create mon-app`
 - `vitejs/vite` (★85k · moyen · cli) — L'outil de build/serveur de dev le plus rapide pour le web moderne. **Pour Thomas :** Démarrer une nouvelle web-app en 10 secondes avec rechargement instantané. · `npm create vite@latest`
 - `chartjs/Chart.js` (★68k · moyen · lib) — Graphiques simples et jolis en JavaScript. **Pour Thomas :** Statistiques d'activité RI, suivi des dépenses, scores des quiz. · `<script src="https://cdn.jsdelivr.net/npm/chart.js">`
 - `bigskysoftware/htmx` (★50k · moyen · lib) — Rendre une page dynamique avec de simples attributs HTML. **Pour Thomas :** Interfaces réactives sans framework lourd, si un jour tu as un petit serveur. · `<script src="https://unpkg.com/htmx.org">`
@@ -82,7 +82,7 @@ _Les briques pour des apps mobiles rapides, belles et hors-ligne sur GitHub Page
 ## 🏠 Auto-hébergement & maison (`selfhost`)
 _Remplacer des services payants par les tiens, sur le Mac ou un mini-serveur : photos, films, domotique, automatisations._
 
-- `immich-app/immich` ⭐ (★124k · moyen · selfhost) — Alternative auto-hébergée à Google Photos : sauvegarde iPhone, reconnaissance faciale, recherche IA. **Pour Thomas :** Héberger les photos de famille sur le GamingSSD avec l'app iPhone, après ton export Google Takeout. · `docker compose (guide officiel immich.app)`
+- `immich-app/immich` ⭐ (★125k · moyen · selfhost) — Alternative auto-hébergée à Google Photos : sauvegarde iPhone, reconnaissance faciale, recherche IA. **Pour Thomas :** Héberger les photos de famille sur le GamingSSD avec l'app iPhone, après ton export Google Takeout. · `docker compose (guide officiel immich.app)`
 - `louislam/uptime-kuma` (★96k · moyen · selfhost) — Surveille que tes sites/services répondent et t'alerte sinon. **Pour Thomas :** Être prévenu si une de tes apps GitHub Pages ou ton tunnel tombe. · `docker run -d -p 3001:3001 louislam/uptime-kuma`
 - `home-assistant/core` (★93k · moyen · selfhost) — La plateforme domotique open-source de référence. **Pour Thomas :** Piloter lumières, chauffage, ESP32 Xiaozhi, et créer des routines (coucher des enfants, départ au travail). · `Home Assistant OS sur mini-PC ou Raspberry Pi`
 - `syncthing/syncthing` (★92k · facile · app) — Synchronisation de fichiers pair-à-pair, sans cloud. **Pour Thomas :** Garder ton Second Brain synchronisé entre plusieurs Mac sans iCloud. · `brew install --cask syncthing`
@@ -98,7 +98,7 @@ _Remplacer des services payants par les tiens, sur le Mac ou un mini-serveur : p
 _Petites apps et outils en ligne de commande qui rendent le Mac nettement plus agréable._
 
 - `ohmyzsh/ohmyzsh` (★192k · moyen · cli) — Configuration zsh avec plugins et thèmes. **Pour Thomas :** Autocomplétion et raccourcis Git pour ton terminal. · `Voir README (une ligne curl)`
-- `localsend/localsend` (★106k · facile · app) — AirDrop open-source entre Mac, iPhone, Android et Windows. **Pour Thomas :** Envoyer un fichier à un PC de l'hôpital ou au téléphone Android d'un proche. · `brew install --cask localsend`
+- `localsend/localsend` (★107k · facile · app) — AirDrop open-source entre Mac, iPhone, Android et Windows. **Pour Thomas :** Envoyer un fichier à un PC de l'hôpital ou au téléphone Android d'un proche. · `brew install --cask localsend`
 - `junegunn/fzf` (★85k · moyen · cli) — Recherche floue interactive dans le terminal. **Pour Thomas :** Retrouver instantanément un fichier ou une commande passée. · `brew install fzf`
 - `jesseduffield/lazygit` (★85k · moyen · cli) — Interface Git visuelle dans le terminal. **Pour Thomas :** Voir et annuler facilement ce que les agents ont modifié dans tes dépôts. · `brew install lazygit`
 - `BurntSushi/ripgrep` (★71k · moyen · cli) — Recherche de texte ultra-rapide dans des milliers de fichiers. **Pour Thomas :** Chercher un mot dans tout ton Second Brain ou tes 32 projets en une fraction de seconde. · `brew install ripgrep`
@@ -114,11 +114,11 @@ _Petites apps et outils en ligne de commande qui rendent le Mac nettement plus a
 ## 🎬 Photo, vidéo & audio (`medias`)
 _Traiter photos de famille, vidéos, transcrire des cours ou des dictées._
 
-- `yt-dlp/yt-dlp` (★218k · moyen · cli) — Télécharge vidéos et audio de milliers de sites. **Pour Thomas :** Garder hors-ligne un webinaire ou une vidéo de technique interventionnelle pour un cours. · `brew install yt-dlp`
-- `openai/whisper` (★116k · moyen · lib) — Le modèle de reconnaissance vocale multilingue d'OpenAI. **Pour Thomas :** Version Python, pratique dans un script de traitement par lot. · `pip install openai-whisper`
+- `yt-dlp/yt-dlp` (★219k · moyen · cli) — Télécharge vidéos et audio de milliers de sites. **Pour Thomas :** Garder hors-ligne un webinaire ou une vidéo de technique interventionnelle pour un cours. · `brew install yt-dlp`
+- `openai/whisper` (★117k · moyen · lib) — Le modèle de reconnaissance vocale multilingue d'OpenAI. **Pour Thomas :** Version Python, pratique dans un script de traitement par lot. · `pip install openai-whisper`
 - `obsproject/obs-studio` (★82k · facile · app) — Enregistrement d'écran et streaming professionnel. **Pour Thomas :** Enregistrer un cours ou une démonstration de tes apps pour les internes. · `brew install --cask obs`
 - `FFmpeg/FFmpeg` (★71k · moyen · cli) — Le couteau suisse audio/vidéo : convertir, couper, compresser. **Pour Thomas :** Transformer une ciné-IRM en MP4/GIF pour une présentation. · `brew install ffmpeg`
-- `ggml-org/whisper.cpp` ⭐ (★56k · moyen · cli) — Transcription vocale Whisper ultra-rapide en local sur Apple Silicon. **Pour Thomas :** Transcrire un staff, un cours enregistré ou une dictée de CR sans service en ligne. · `brew install whisper-cpp`
+- `ggml-org/whisper.cpp` ⭐ (★57k · moyen · cli) — Transcription vocale Whisper ultra-rapide en local sur Apple Silicon. **Pour Thomas :** Transcrire un staff, un cours enregistré ou une dictée de CR sans service en ligne. · `brew install whisper-cpp`
 - `upscayl/upscayl` (★55k · facile · app) — Agrandit et améliore les images par IA, en local. **Pour Thomas :** Redonner de la netteté à de vieilles photos de famille ou à une capture basse définition. · `brew install --cask upscayl`
 - `iina/iina` (★48k · facile · app) — Lecteur vidéo moderne pour macOS. **Pour Thomas :** Lit tout (MKV, sous-titres…) avec une interface native. · `brew install --cask iina`
 - `photoprism/photoprism` (★41k · moyen · selfhost) — Gestion de photos auto-hébergée avec IA (alternative à Immich). **Pour Thomas :** Parcourir et classer les archives Google Takeout par lieux et visages. · `Docker`
@@ -129,7 +129,7 @@ _Traiter photos de famille, vidéos, transcrire des cours ou des dictées._
 _Rétro-gaming à la manette 8BitDo, streaming de jeux, et moteurs pour créer tes propres jeux familiaux._
 
 - `godotengine/godot` ⭐ (★123k · moyen · app) — Moteur de jeu 2D/3D gratuit et léger. **Pour Thomas :** Créer un vrai jeu familial (DinoCiel, Forestia) exportable sur iPhone et le web. · `brew install --cask godot`
-- `SunshineStream/Sunshine` (★45k · moyen · app) — Le serveur de streaming de jeux à installer sur le PC (pour Moonlight). **Pour Thomas :** Côté PC, pour streamer vers tous tes écrans. · `Télécharger dans les Releases`
+- `SunshineStream/Sunshine` (★46k · moyen · app) — Le serveur de streaming de jeux à installer sur le PC (pour Moonlight). **Pour Thomas :** Côté PC, pour streamer vers tous tes écrans. · `Télécharger dans les Releases`
 - `phaserjs/phaser` (★41k · avancé · lib) — Framework de jeux 2D HTML5. **Pour Thomas :** Jeux web jouables directement depuis le Tapp Store / Mapp Store. · `npm create @phaserjs/game@latest`
 - `moonlight-stream/moonlight-qt` (★21k · facile · app) — Streaming de jeux depuis un PC vers Mac, iPad, TV. **Pour Thomas :** Jouer aux jeux du PC gaming sur la télé ou l'iPad. · `brew install --cask moonlight`
 - `OpenEmu/OpenEmu` (★18k · facile · app) — Émulation rétro « à la Apple », très simple sur macOS. **Pour Thomas :** L'option la plus simple pour Marie : glisser un jeu, brancher la manette, jouer. · `brew install --cask openemu`
@@ -163,11 +163,11 @@ _Budgets et patrimoine (banque, crypto, investissements) en gardant tes données
 ## 🎓 Apprendre & listes de référence (`apprendre`)
 _Les « awesome lists » et cours gratuits les plus étoilés de GitHub — des mines d'or à parcourir._
 
-- `sindresorhus/awesome` ⭐ (★559k · facile · liste) — La liste des listes « awesome » : le meilleur de chaque sujet. **Pour Thomas :** Point de départ pour explorer n'importe quel domaine (macOS, self-hosted, médical…). · `Lire sur GitHub`
-- `public-apis/public-apis` (★506k · facile · liste) — Des centaines d'API gratuites (météo, transports, jours fériés…). **Pour Thomas :** Trouver une source de données pour une nouvelle app (météo pour Voyages-Voyages, jours fériés pour les plannings). · `Lire sur GitHub`
-- `EbookFoundation/free-programming-books` (★404k · facile · liste) — Des milliers de livres de programmation gratuits, dont en français. **Pour Thomas :** Apprendre Python ou JavaScript à ton rythme. · `Lire sur GitHub`
+- `sindresorhus/awesome` ⭐ (★560k · facile · liste) — La liste des listes « awesome » : le meilleur de chaque sujet. **Pour Thomas :** Point de départ pour explorer n'importe quel domaine (macOS, self-hosted, médical…). · `Lire sur GitHub`
+- `public-apis/public-apis` (★507k · facile · liste) — Des centaines d'API gratuites (météo, transports, jours fériés…). **Pour Thomas :** Trouver une source de données pour une nouvelle app (météo pour Voyages-Voyages, jours fériés pour les plannings). · `Lire sur GitHub`
+- `EbookFoundation/free-programming-books` (★405k · facile · liste) — Des milliers de livres de programmation gratuits, dont en français. **Pour Thomas :** Apprendre Python ou JavaScript à ton rythme. · `Lire sur GitHub`
 - `nilbuild/developer-roadmap` (★375k · facile · liste) — Feuilles de route visuelles pour apprendre le dev (frontend, IA, DevOps…). **Pour Thomas :** Savoir quoi apprendre ensuite pour progresser sur tes apps. · `roadmap.sh`
-- `awesome-selfhosted/awesome-selfhosted` (★350k · facile · liste) — Le catalogue de tous les logiciels auto-hébergeables. **Pour Thomas :** Avant de payer un abonnement, vérifier s'il existe une alternative gratuite. · `Lire sur GitHub`
+- `awesome-selfhosted/awesome-selfhosted` (★351k · facile · liste) — Le catalogue de tous les logiciels auto-hébergeables. **Pour Thomas :** Avant de payer un abonnement, vérifier s'il existe une alternative gratuite. · `Lire sur GitHub`
 - `microsoft/generative-ai-for-beginners` (★126k · moyen · liste) — 21 leçons gratuites sur l'IA générative. **Pour Thomas :** Base solide pour un cours IA aux internes. · `Lire sur GitHub`
 - `rasbt/LLMs-from-scratch` (★111k · avancé · liste) — Livre/cours pour comprendre et construire un LLM étape par étape. **Pour Thomas :** Comprendre vraiment comment marchent les IA que tu utilises tous les jours. · `Notebooks Jupyter`
 - `dair-ai/Prompt-Engineering-Guide` (★81k · facile · liste) — Guide complet du prompt engineering. **Pour Thomas :** Mieux formuler tes demandes aux agents. · `promptingguide.ai`
